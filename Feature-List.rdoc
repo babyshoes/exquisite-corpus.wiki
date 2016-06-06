@@ -1,0 +1,41 @@
+Users
+* Authentication
+* Profile
+  * Image
+  * Bio
+  * List of poems contributed to
+* Friend list
+* Stats
+
+Poems
+* Access control
+  * Viewing
+    * Public
+    * Private to contributors
+  * Creating
+    * Public
+    * Private to group
+* Starting a poem
+  * Specify who can contribute
+* Add to a poem
+* Finish a poem
+  * Option available once all users in the group have contributed at least once (or after n turns for public)
+* Contributor list associated with each poem (but not to corresponding lines)
+
+Home page
+* Trending poems
+* Random poem
+* Word cloud
+* User search
+* Find a poem to contribute to
+
+Integrations
+* Facebook
+  * Authentication
+  * Sharing public poems
+* Email
+  * Authentication (through gmail)
+  * Contribute to poems through email
+* SMS
+  * Contribute to poems through text
+
